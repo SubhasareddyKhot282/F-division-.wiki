@@ -1,2 +1,2 @@
-Welcome to the F-division- 
+Welcome to the F-division
 
